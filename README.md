@@ -49,11 +49,11 @@ The model's performance is evaluated quantitatively, and the training progress i
 The training and validation losses are monitored to ensure the model is learning effectively without overfitting.
 
 **Training Loss:**
-![Training Loss Curve](Screenshot%202025-09-04%20141925.png)
+![Training Loss Curve](images\Screenshot 2025-09-04 141925.png)
 *The training loss steadily decreases over epochs, indicating that the model is learning from the training data.*
 
 **Validation Loss:**
-![Validation Loss Curve](Screenshot%202025-09-04%20143249.png)
+![Validation Loss Curve](images\Screenshot 2025-09-04 143249.png)
 *The validation loss also shows a clear downward trend, confirming that the model generalizes well to unseen data.*
 
 ### Key Achievements
@@ -99,7 +99,7 @@ Follow these instructions to set up and run the project on your local machine.
 
 1.  **Clone the repository:**
     ```bash
-    git clone [https://github.com/nimesh33390/background-removal-pytorch.git](https://github.com/nimesh33390/background-removal-pytorch.git)
+    git clone [https://github.com/AashishG01/Bg_removal.git](https://github.com/AashishG01/Bg_removal.git)
     cd background-removal-pytorch
     ```
 
