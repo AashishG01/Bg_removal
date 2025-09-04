@@ -53,7 +53,7 @@ The training and validation losses are monitored to ensure the model is learning
 *The training loss steadily decreases over epochs, indicating that the model is learning from the training data.*
 
 **Validation Loss:**
-![Validation Loss Curve](images/Screenshot 2025-09-04 143249.png)
+![Validation Loss Curve](images/Screenshot%202025-09-04%20143249.png)
 *The validation loss also shows a clear downward trend, confirming that the model generalizes well to unseen data.*
 
 ### Key Achievements
